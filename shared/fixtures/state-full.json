@@ -1,0 +1,434 @@
+{
+  "id": "ses_1",
+  "title": "Juggling Woman arm",
+  "project": "market-day",
+  "rev": 17,
+  "pages": [
+    {
+      "id": "pg_1",
+      "aspect": 0.75
+    },
+    {
+      "id": "pg_2",
+      "aspect": 1.3333,
+      "title": "Juggling Woman, front",
+      "refImage": "refs/ref_1.png",
+      "underlay": {
+        "optionId": "op_r1_2",
+        "opacity": 0.5,
+        "image": "gens/rd_1/op_r1_2.png",
+        "hidden": true
+      }
+    }
+  ],
+  "currentPageId": "pg_1",
+  "strokes": [
+    {
+      "id": "st_1",
+      "pageId": "pg_1",
+      "tool": "pen",
+      "color": "#1A1A1A",
+      "width": 3,
+      "points": [
+        {
+          "x": 412.5,
+          "y": 300,
+          "p": 0.42,
+          "t": 1796883001000
+        },
+        {
+          "x": 430,
+          "y": 310.25,
+          "p": 0.61,
+          "t": 1796883001016
+        },
+        {
+          "x": 455,
+          "y": 322,
+          "p": 0.55,
+          "t": 1796883001033
+        }
+      ],
+      "layerId": "ly_1_1"
+    },
+    {
+      "id": "st_2",
+      "pageId": "pg_1",
+      "tool": "highlighter",
+      "color": "#F2C200",
+      "width": 18,
+      "points": [
+        {
+          "x": 100,
+          "y": 100,
+          "p": 1,
+          "t": 1796883005000
+        },
+        {
+          "x": 200,
+          "y": 105,
+          "p": 1,
+          "t": 1796883005100
+        }
+      ]
+    }
+  ],
+  "selections": [
+    {
+      "id": "sel_1",
+      "pageId": "pg_1",
+      "polygon": [
+        {
+          "x": 380,
+          "y": 260
+        },
+        {
+          "x": 520,
+          "y": 260
+        },
+        {
+          "x": 520,
+          "y": 360
+        },
+        {
+          "x": 380,
+          "y": 360
+        }
+      ],
+      "t0": 1796883007000,
+      "t1": 1796883007900
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "text": "this should be much longer",
+      "final": true,
+      "t0": 1796883000800,
+      "t1": 1796883002600,
+      "words": [
+        {
+          "w": "this",
+          "t0": 1796883000800,
+          "t1": 1796883001050,
+          "conf": 0.97
+        },
+        {
+          "w": "should",
+          "t0": 1796883001100,
+          "t1": 1796883001400,
+          "conf": 0.95
+        },
+        {
+          "w": "be",
+          "t0": 1796883001420,
+          "t1": 1796883001550
+        },
+        {
+          "w": "much",
+          "t0": 1796883001600,
+          "t1": 1796883001900
+        },
+        {
+          "w": "longer",
+          "t0": 1796883001950,
+          "t1": 1796883002600,
+          "conf": 0.9
+        }
+      ]
+    },
+    {
+      "id": "seg_2",
+      "text": "a big toothy grin",
+      "final": true,
+      "edited": true,
+      "src": "stt",
+      "t0": 1796883009000,
+      "t1": 1796883010400,
+      "words": [
+        {
+          "w": "a",
+          "t0": 1796883009000,
+          "t1": 1796883009100
+        },
+        {
+          "w": "big",
+          "t0": 1796883009150,
+          "t1": 1796883009400
+        },
+        {
+          "w": "toothy",
+          "t0": 1796883009450,
+          "t1": 1796883009900
+        },
+        {
+          "w": "grim",
+          "t0": 1796883009950,
+          "t1": 1796883010400,
+          "conf": 0.41
+        }
+      ]
+    },
+    {
+      "id": "note_1",
+      "text": "three teeth only",
+      "words": [
+        {
+          "w": "three",
+          "t0": 1796883015000,
+          "t1": 1796883015000
+        },
+        {
+          "w": "teeth",
+          "t0": 1796883015000,
+          "t1": 1796883015000
+        },
+        {
+          "w": "only",
+          "t0": 1796883015000,
+          "t1": 1796883015000
+        }
+      ],
+      "final": true,
+      "src": "typed",
+      "t0": 1796883015000,
+      "t1": 1796883015000
+    }
+  ],
+  "rounds": [
+    {
+      "id": "rd_1",
+      "pageId": "pg_1",
+      "mode": "live",
+      "t": 1796883003000,
+      "options": [
+        {
+          "id": "op_r1_1",
+          "roundId": "rd_1",
+          "slot": 0,
+          "status": "ready",
+          "image": "gens/rd_1/op_r1_1.png",
+          "prompt": "figure with a much longer left arm, pencil sketch",
+          "source": "gen",
+          "steer": {
+            "change": 85,
+            "sliders": [
+              {
+                "low": "eerie",
+                "high": "cosy",
+                "value": 70
+              }
+            ]
+          }
+        },
+        {
+          "id": "op_r1_2",
+          "roundId": "rd_1",
+          "slot": 1,
+          "status": "ready",
+          "image": "gens/rd_1/op_r1_2.png",
+          "prompt": "figure with a much longer left arm, ink",
+          "source": "gen"
+        },
+        {
+          "id": "op_r1_3",
+          "roundId": "rd_1",
+          "slot": 2,
+          "status": "pending",
+          "source": "gen"
+        },
+        {
+          "id": "op_r1_4",
+          "roundId": "rd_1",
+          "slot": 3,
+          "status": "failed",
+          "source": "gen"
+        }
+      ]
+    },
+    {
+      "id": "rd_2",
+      "pageId": "pg_2",
+      "mode": "refine",
+      "t": 1796883020000,
+      "options": [
+        {
+          "id": "op_c_1",
+          "roundId": "rd_2",
+          "slot": 0,
+          "status": "ready",
+          "image": "gens/rd_2/op_c_1.png",
+          "source": "claude"
+        }
+      ]
+    }
+  ],
+  "intents": [
+    {
+      "id": "in_1",
+      "kind": "speech+pen",
+      "strokeIds": [
+        "st_1"
+      ],
+      "segmentIds": [
+        "seg_1"
+      ],
+      "bbox": [
+        412.5,
+        300,
+        455,
+        322
+      ],
+      "summary": "\"this should be much longer\" while drawing group 1"
+    },
+    {
+      "id": "in_2",
+      "kind": "pen-only",
+      "strokeIds": [
+        "st_2"
+      ],
+      "segmentIds": [],
+      "bbox": [
+        100,
+        100,
+        200,
+        105
+      ]
+    },
+    {
+      "id": "in_3",
+      "kind": "speech+pen",
+      "strokeIds": [],
+      "selectionId": "sel_1",
+      "segmentIds": [
+        "seg_2"
+      ],
+      "bbox": [
+        380,
+        260,
+        520,
+        360
+      ]
+    },
+    {
+      "id": "in_4",
+      "kind": "speech-only",
+      "strokeIds": [],
+      "segmentIds": [
+        "seg_2"
+      ]
+    }
+  ],
+  "live": true,
+  "budget": {
+    "sessionAud": 0.42,
+    "capSessionAud": 5,
+    "dayAud": 1.87,
+    "capDayAud": 20,
+    "paused": false
+  },
+  "gpu": "warming",
+  "claude": {
+    "state": "done",
+    "text": "Lengthened the left arm and pushed v2",
+    "t": 1796883040000
+  },
+  "gpuEtaMs": 32000,
+  "settings": {
+    "options": 3,
+    "warmOnOpen": true,
+    "capSessionAud": 5,
+    "capDayAud": 20,
+    "penIdleMs": 1000,
+    "secondGpu": false,
+    "speechCleanup": false
+  },
+  "speechAvailable": false,
+  "steers": [
+    {
+      "pageId": "pg_1",
+      "change": {
+        "value": 85,
+        "locked": false,
+        "auto": 90
+      },
+      "sliders": [
+        {
+          "id": "sl_1",
+          "low": "eerie",
+          "high": "cosy",
+          "value": 70,
+          "read": 55,
+          "touched": true,
+          "locked": false
+        },
+        {
+          "id": "sl_2",
+          "low": "plain",
+          "high": "70s poster",
+          "value": 50,
+          "read": 50,
+          "touched": false,
+          "locked": true,
+          "custom": true
+        }
+      ],
+      "menu": [
+        {
+          "id": "sl_3",
+          "low": "quiet",
+          "high": "busy"
+        }
+      ],
+      "mood": "warm, sleepy, a little lonely",
+      "reading": true
+    }
+  ],
+  "images": [
+    {
+      "id": "im_1",
+      "pageId": "pg_1",
+      "image": "refs/im_0a1b2c3d4e5f6071.png",
+      "x": 500,
+      "y": 420.5,
+      "w": 300,
+      "h": 200,
+      "rot": -12.5,
+      "z": 1,
+      "t": 1797248920000
+    },
+    {
+      "id": "im_2",
+      "pageId": "pg_1",
+      "image": "refs/im_0a1b2c3d4e5f6071.png",
+      "x": 500,
+      "y": 420.5,
+      "w": 300,
+      "h": 200,
+      "rot": -12.5,
+      "z": 2,
+      "t": 1797248920000,
+      "hidden": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "ly_1_1",
+      "pageId": "pg_1",
+      "n": 1,
+      "t0": 0,
+      "t1": 1796883003000,
+      "hidden": true
+    },
+    {
+      "id": "ly_1_2",
+      "pageId": "pg_1",
+      "n": 2,
+      "t0": 1796883003000,
+      "roundId": "rd_1"
+    }
+  ],
+  "picturesAvailable": false,
+  "agentConnected": true,
+  "ownGpu": true
+}

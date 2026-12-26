@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A landing page mockup for a product called Steady, viewed straight on. A slim navigation bar across the top with a small solid logo block at left and a few short grey bars at right. Below, a large hero section with a thick grey headline bar and thin grey lines of body text, and a solid orange pill-shaped button with no label in the centre. Three square cards in a row beneath with simple grey placeholder blocks, flat minimal web design on a clean white background, soft blue and grey palette.\"},{\"prompt\":\"A landing page mockup for a product called Steady, viewed straight on, in a dark modern style. A slim dark navigation bar across the top with a small glowing logo block and grey bars. A large dark hero section with a thick light grey headline bar, thin grey body lines, and a bright teal solid pill-shaped button in the centre with no label. Three square cards below with soft grey placeholder blocks, sleek night-mode palette with teal accents.\"},{\"prompt\":\"A landing page mockup for a product called Steady, viewed straight on, in a warm editorial style. A slim cream navigation bar across the top with a small terracotta logo block and short grey bars. A spacious hero section with a thick charcoal headline bar, thin grey body lines, and a terracotta solid pill-shaped button in the centre with no label. Three square cards in a row beneath with soft beige placeholder blocks, calm warm palette with generous spacing.\"}],\"title\":\"Steady landing page\",\"brief\":\"Website landing page mockup for Steady: navigation bar, large hero section with headline and centred button, three cards below. Clean flat UI style, minimal palette, grey placeholder text.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Landing page for Steady with a headline and a centred sign up style button in the hero.\"}]}",
+  "usage": {
+    "input_tokens": 874,
+    "output_tokens": 595,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1508
+}

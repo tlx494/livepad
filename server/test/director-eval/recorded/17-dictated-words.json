@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A clean website button on a plain white page, a solid orange rounded pill shape with the words Buy now in white centered on it, flat modern web design, crisp edges, soft neutral background.\"},{\"prompt\":\"A website call-to-action button on a white page, a rounded orange pill shape with a small white label reading Buy now, soft shadow, minimal product-page styling, bright daylight palette.\"},{\"prompt\":\"A website call-to-action button on a light grey page, a rounded orange pill shape with the label Buy now in bold white, subtle gradient, clean vector-like illustration style.\"}],\"title\":\"Buy now button\",\"brief\":\"Website mockup: a wide rectangular button outlined on blank paper, with a Buy now call-to-action; clean flat web design, orange and white palette, minimal and bright.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"The wide rectangle becomes a button reading exactly Buy now, filling the drawn box.\"}]}",
+  "usage": {
+    "input_tokens": 1027,
+    "output_tokens": 323,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1712
+}

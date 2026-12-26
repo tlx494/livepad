@@ -1,0 +1,60 @@
+{
+  "v": 1,
+  "type": "intents",
+  "intents": [
+    {
+      "id": "in_1",
+      "kind": "speech+pen",
+      "strokeIds": [
+        "st_1"
+      ],
+      "segmentIds": [
+        "seg_1"
+      ],
+      "bbox": [
+        412.5,
+        300,
+        455,
+        322
+      ],
+      "summary": "\"this should be much longer\" while drawing group 1"
+    },
+    {
+      "id": "in_2",
+      "kind": "pen-only",
+      "strokeIds": [
+        "st_2"
+      ],
+      "segmentIds": [],
+      "bbox": [
+        100,
+        100,
+        200,
+        105
+      ]
+    },
+    {
+      "id": "in_3",
+      "kind": "speech+pen",
+      "strokeIds": [],
+      "selectionId": "sel_1",
+      "segmentIds": [
+        "seg_2"
+      ],
+      "bbox": [
+        380,
+        260,
+        520,
+        360
+      ]
+    },
+    {
+      "id": "in_4",
+      "kind": "speech-only",
+      "strokeIds": [],
+      "segmentIds": [
+        "seg_2"
+      ]
+    }
+  ]
+}

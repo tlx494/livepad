@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Builder C's feature screens. Every string these screens show lives here. -->
+    <string name="feat_more">More</string>
+    <string name="feat_gallery">Gallery</string>
+    <string name="feat_pages">Pages</string>
+    <string name="feat_history">History</string>
+    <string name="feat_settings">Settings</string>
+    <string name="feat_share">Export</string>
+    <string name="feat_clear_page">Clear page</string>
+    <string name="feat_back">Back</string>
+    <string name="feat_cancel">Cancel</string>
+    <string name="feat_delete">Delete</string>
+    <string name="feat_rename">Rename</string>
+    <string name="feat_open">Open</string>
+    <string name="feat_ok">OK</string>
+    <string name="feat_retry">Try again</string>
+    <string name="feat_failed">The computer is not answering. Check it is awake.</string>
+
+    <!-- What can be done to a design, a page or a picture: the words of web/src/strings.features.ts -->
+    <string name="design_menu">Design menu</string>
+    <string name="new_design">New design</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="move_to_project">Move to project</string>
+    <string name="copy_to_fmt">Copy to %1$s</string>
+    <string name="export">Export</string>
+    <string name="delete_design">Delete design</string>
+    <string name="delete_page">Delete page</string>
+    <string name="page_add_after">Add page after</string>
+    <string name="move_earlier">Move earlier</string>
+    <string name="move_later">Move later</string>
+    <string name="new_page">New page</string>
+    <string name="paste">Paste</string>
+    <string name="insert_picture">Insert picture</string>
+    <string name="bring_forward">Bring forward</string>
+    <string name="send_back">Send back</string>
+    <string name="picture_place">Place picture</string>
+    <string name="deleted">Deleted</string>
+    <plurals name="designs_deleted">
+        <item quantity="one">%1$d design deleted</item>
+        <item quantity="other">%1$d designs deleted</item>
+    </plurals>
+    <string name="design_made_fmt">Made “%1$s”</string>
+    <string name="design_copy_fmt">%1$s copy</string>
+    <string name="design_copied_fmt">Copied to %1$s</string>
+    <string name="design_moved_fmt">Moved to %1$s</string>
+    <string name="design_moved_out">Moved out of its project</string>
+    <string name="design_unreadable">That design did not open.</string>
+    <string name="closed_there_fmt">“%1$s” was deleted on the computer. It is in the Trash.</string>
+
+    <!-- Gallery -->
+    <string name="gallery_menu_fmt">Menu for %1$s</string>
+    <string name="gallery_no_project">No project</string>
+    <string name="new_project">New project</string>
+    <plurals name="gallery_pages">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+    <string name="gallery_empty">No designs yet.</string>
+    <string name="gallery_no_match">Nothing by that name.</string>
+    <string name="gallery_search">Search</string>
+    <string name="gallery_search_clear">Clear the search</string>
+    <string name="gallery_select">Select</string>
+    <string name="gallery_selected_fmt">%1$d selected</string>
+    <string name="gallery_done">Done</string>
+    <string name="gallery_trash">Trash</string>
+    <string name="gallery_trash_fmt">Trash (%1$d)</string>
+    <string name="trash_empty">The Trash is empty.</string>
+    <plurals name="trash_days">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <string name="restore">Restore</string>
+    <string name="delete_for_good">Delete for good</string>
+    <string name="forever_body_fmt">“%1$s” cannot come back after this.</string>
+
+    <!-- New design, and pictures on their way in -->
+    <string name="new_blank">Blank</string>
+    <string name="import_photos">Photos</string>
+    <string name="import_camera">Camera</string>
+    <string name="import_camera_denied">Camera access is off. Turn it on in Android settings, Apps, LivePad.</string>
+    <string name="picture_unreadable">That file is not a picture.</string>
+    <string name="nothing_to_paste">No picture to paste.</string>
+    <string name="shared_title">Where does it go?</string>
+    <string name="shared_page">This page</string>
+
+    <!-- Layers -->
+    <string name="layers">Layers</string>
+    <string name="layer_ink">Ink</string>
+    <string name="layer_new_ink">New ink</string>
+    <string name="layer_ink_round_fmt">Ink, round %1$d</string>
+    <string name="layer_picture">Picture</string>
+    <string name="layer_picture_fmt">Picture %1$d</string>
+    <string name="layer_picked">Picked option</string>
+    <string name="layer_show_fmt">Show %1$s</string>
+    <string name="layer_hide_fmt">Hide %1$s</string>
+    <string name="layer_merge">Bring into new ink</string>
+    <string name="show_old_ink">Show old ink</string>
+
+    <!-- Where designs live -->
+    <string name="home_phone">this phone</string>
+    <string name="home_computer">the computer</string>
+    <string name="lives_on_fmt">This design lives on %1$s.</string>
+    <string name="lives_here">This design lives on this phone.</string>
+    <plurals name="copy_over">
+        <item quantity="one">Copy the design on this phone to %2$s?</item>
+        <item quantity="other">Copy the %1$d designs on this phone to %2$s?</item>
+    </plurals>
+    <string name="copy_over_yes">Copy</string>
+    <string name="copy_over_no">Keep here</string>
+    <plurals name="moving_over">
+        <item quantity="one">%1$d design is going to %2$s</item>
+        <item quantity="other">%1$d designs are going to %2$s</item>
+    </plurals>
+    <string name="sync_busy_fmt">Bringing %1$s and this phone level.</string>
+    <string name="sync_away_fmt">%1$s is not answering. Everything is kept on this phone.</string>
+    <plurals name="sync_waiting">
+        <item quantity="one">%2$s is not answering. %1$d design has changes waiting.</item>
+        <item quantity="other">%2$s is not answering. %1$d designs have changes waiting.</item>
+    </plurals>
+
+    <!-- Pages -->
+    <string name="pages_add">Add page</string>
+    <string name="pages_page_fmt">Page %1$d</string>
+
+    <!-- History -->
+    <string name="history_empty">No options on this page yet.</string>
+    <string name="history_mode_live">Live</string>
+    <string name="history_mode_refine">Refined</string>
+    <string name="history_mode_inpaint">Changed part</string>
+    <string name="history_refine">Refine</string>
+    <string name="history_under">Under your drawing</string>
+
+    <!-- Share and export -->
+    <string name="share_all">Everything</string>
+    <string name="share_ink">Ink only</string>
+    <string name="share_image">Picture only</string>
+    <string name="share_send">Share</string>
+    <string name="share_save">Save to Pictures</string>
+    <string name="share_saved">Saved to Pictures/LivePad</string>
+    <string name="share_working">Exporting page</string>
+    <string name="share_failed">The page did not export. Try again.</string>
+    <string name="share_save_failed">The picture was not saved. Check the phone has room for it.</string>
+    <string name="share_chooser">Share page</string>
+
+    <!-- Offline -->
+    <string name="offline_connecting">Connecting</string>
+    <string name="offline_unreachable">The computer is not answering</string>
+    <string name="offline_token">The computer refused this phone. Pair again.</string>
+    <string name="offline_reconnecting">Connection lost</string>
+    <string name="offline_retry_fmt">Next try in %1$d s</string>
+    <plurals name="offline_pending">
+        <item quantity="one">%1$d stroke waiting</item>
+        <item quantity="other">%1$d strokes waiting</item>
+    </plurals>
+    <string name="offline_send_waits">Send waiting</string>
+    <string name="offline_pair">Pair again</string>
+
+    <!-- Settings: the groups and words of the computer app (web/src/strings.ts) -->
+    <string name="set_drawing">Drawing</string>
+    <string name="set_finger">Finger</string>
+    <string name="set_finger_draws">Draws</string>
+    <string name="set_finger_moves">Moves the page</string>
+    <string name="set_pen_button">S Pen button</string>
+    <string name="set_pen_erase">Erase</string>
+    <string name="set_pen_nothing">Nothing</string>
+    <string name="set_pressure">Pen pressure</string>
+    <string name="set_pressure_light">Light</string>
+    <string name="set_pressure_normal">Normal</string>
+    <string name="set_pressure_firm">Firm</string>
+    <string name="set_pen_pause">Pen pause before a round</string>
+    <string name="set_seconds_fmt">%1$.1f s</string>
+    <string name="set_strip_portrait">Options, phone upright</string>
+    <string name="set_strip_landscape">Options, phone sideways</string>
+    <string name="set_top">Top</string>
+    <string name="set_bottom">Bottom</string>
+    <string name="set_left">Left</string>
+    <string name="set_right">Right</string>
+    <string name="set_keep_on">Keep the screen on</string>
+    <string name="set_pictures">Pictures</string>
+    <string name="set_server_offline">These are kept on the computer, which is not connected.</string>
+    <string name="set_options">Options per round</string>
+    <string name="set_cap_session">Spend cap, each design</string>
+    <string name="set_cap_day">Spend cap, each day</string>
+    <string name="set_spent_fmt">%1$s so far</string>
+    <string name="set_warm">Warm the GPU when this app opens</string>
+    <string name="set_second_gpu">Second GPU</string>
+    <string name="set_second_gpu_hint">About A$4.00 an hour while both are warm</string>
+    <string name="set_speech">Speech</string>
+    <string name="set_mic">Mic</string>
+    <string name="set_mic_test">Test</string>
+    <string name="set_mic_stop">Stop</string>
+    <string name="mic_test_computer">The computer listens.</string>
+    <string name="mic_test_phone">This phone listens.</string>
+    <string name="mic_test_starting">Starting</string>
+    <string name="mic_test_say">Say something.</string>
+    <string name="mic_test_nothing">The mic hears nothing.</string>
+    <string name="mic_test_hearing">Hearing you.</string>
+    <string name="mic_test_no_words">Hearing you, but no words yet.</string>
+    <string name="set_language">Language, when this phone listens</string>
+    <string name="set_language_own">As the phone</string>
+    <string name="set_speech_cleanup">Take out fillers and take-backs</string>
+    <string name="set_speech_cleanup_hint">About A$0.10 an hour of talk</string>
+    <string name="set_computers">Computers</string>
+    <string name="set_none_paired">No computer paired</string>
+    <string name="set_pair">Pair</string>
+    <string name="set_connected">Connected</string>
+    <string name="set_not_connected">Not connected</string>
+    <string name="set_forget">Forget</string>
+    <string name="set_forget_title">Forget this computer?</string>
+    <string name="set_app">App</string>
+    <string name="set_theme">Theme</string>
+    <string name="set_theme_system">System</string>
+    <string name="set_theme_light">Light</string>
+    <string name="set_theme_dark">Dark</string>
+    <string name="set_storage">Storage used</string>
+    <plurals name="set_trash">
+        <item quantity="one">%1$d design</item>
+        <item quantity="other">%1$d designs</item>
+    </plurals>
+    <string name="set_version">Version</string>
+    <string name="set_version_look">Look for a newer version</string>
+    <string name="set_version_looking">Looking for a newer version</string>
+    <string name="set_version_newest">This is the newest version.</string>
+    <string name="set_version_newer_fmt">%1$s is available</string>
+    <string name="set_version_open">Open the page</string>
+    <!-- The same words as the About page on the computer (web/src/strings.keys.ts) -->
+    <string name="set_licences">Open source licences</string>
+    <string name="set_licences_of_fmt">%1$d open source parts are inside LivePad.</string>
+    <string name="set_licences_failed">The list did not load. Close this and open it again.</string>
+    <string name="set_licences_app">The app</string>
+    <string name="set_licences_google">Under Google\'s own terms</string>
+    <string name="set_licences_inside">Inside Google\'s parts</string>
+    <string name="set_licences_terms">This part is not open source. Google\'s terms for it are on this page:</string>
+    <string name="set_server_version_fmt">Computer %1$s</string>
+    <!-- Settings: may the AI's pictures open LivePad (round 7, debug builds only) -->
+    <string name="set_opens">Open for new pictures</string>
+    <string name="set_opens_on">Pictures from the AI open LivePad.</string>
+    <string name="set_opens_off">Pictures from the AI come as a notification.</string>
+    <string name="set_opens_ready">Allowed</string>
+    <string name="scan_allow_short">Allow</string>
+
+    <!-- Permission explanations shown before the system prompt -->
+    <string name="perm_camera_scan_body">Camera access reads the QR code on the computer.</string>
+    <string name="perm_camera_photo_title">Camera</string>
+    <string name="perm_camera_photo_body">Camera access takes a picture to place on the page.</string>
+    <string name="perm_mic_title">Microphone</string>
+    <string name="perm_mic_body">Microphone access puts spoken words into the transcript while the mic is on.</string>
+    <string name="perm_mic_body_notify">Microphone access puts spoken words into the transcript while the mic is on. A notification shows while listening.</string>
+    <string name="perm_network_title">Local network</string>
+    <string name="perm_network_body">Local network access reaches LivePad on the computer over Wi-Fi.</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_not_now">Not now</string>
+</resources>

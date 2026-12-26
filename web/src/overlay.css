@@ -1,0 +1,525 @@
+/* The overlay view (?view=overlay): page edge to edge, one compact bar on
+   hover. Native look tokens only (theme.ts CSS variables, design-native.md). */
+
+html.lp-ov-doc,
+html.lp-ov-doc body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+/* see-through host: nothing behind the page but what the paper tint draws */
+html.lp-ov-clear,
+html.lp-ov-clear body {
+  background: transparent;
+}
+html.lp-ov-doc #app {
+  display: block;
+  height: 100%;
+}
+
+.lp-ov {
+  position: fixed;
+  inset: 0;
+  --ov-edge: 0px;
+  --ov-inner: var(--radius);
+  font: 500 var(--font-label, 14px) / 1.2 var(--font);
+  color: var(--text);
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* the page and what lies on it */
+.lp-ov-sheet {
+  position: absolute;
+  inset: var(--ov-edge);
+  overflow: hidden;
+  border-radius: var(--ov-inner);
+  /* hairline so the window can be found on a see-through background */
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+/* Document PiP and popups have their own window edge */
+.lp-ov[data-host="docpip"] .lp-ov-sheet,
+.lp-ov[data-host="popup"] .lp-ov-sheet,
+.lp-ov[data-host="none"] .lp-ov-sheet {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ---- the edge (the light desktop app): the system's glass shows through it, and it moves the window ---- */
+.lp-ov-edge {
+  position: absolute;
+  inset: 0;
+  display: none;
+  border-radius: calc(var(--ov-inner) + var(--ov-edge));
+  cursor: grab;
+}
+.lp-ov.lp-ov-framed {
+  --ov-inner: 10px;
+}
+.lp-ov-framed .lp-ov-edge {
+  display: block;
+}
+.lp-ov-framed .lp-ov-sheet {
+  box-shadow: none;
+}
+/* no glass: Reduce Transparency, or a system without it */
+/* a ring round the page, never a sheet behind it, or the page could not be seen through */
+.lp-ov-plain .lp-ov-sheet {
+  outline: 1px solid var(--line);
+  box-shadow: 0 0 0 calc(var(--ov-edge) - 1px) var(--surface-3), 0 0 0 var(--ov-edge) var(--line);
+}
+
+.lp-ov-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  -webkit-app-region: no-drag;
+}
+
+/* the words as they are heard, then Scribble, in a row under the page so they never cover it */
+.lp-ov .mic-line {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 44px;
+  max-width: none;
+  justify-content: space-between;
+  border-radius: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  -webkit-app-region: no-drag;
+}
+.lp-ov.lp-ov-mic .lp-ov-canvas {
+  height: calc(100% - 44px);
+}
+.lp-ov.lp-ov-mic:not(.lp-ov-framed) .lp-ov-grip {
+  bottom: 44px;
+}
+
+/* ---- the bar ---- */
+.lp-ov-bar {
+  position: absolute;
+  top: var(--gap-2);
+  left: 50%;
+  transform: translate(-50%, -4px);
+  height: 40px;
+  padding: 0 var(--gap-1);
+  gap: 0;
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+  -webkit-app-region: drag; /* the bar moves the window in the desktop app */
+  z-index: 2;
+}
+.lp-ov.lp-ov-hover .lp-ov-bar {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
+.lp-ov.lp-ov-drawing .lp-ov-bar,
+.lp-ov.lp-ov-through .lp-ov-bar,
+.lp-ov.lp-ov-through .lp-ov-grip,
+.lp-ov.lp-ov-through .lp-ov-drop {
+  opacity: 0;
+  pointer-events: none;
+}
+.lp-ov-group {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+}
+.lp-ov-bar [hidden] {
+  display: none;
+}
+.lp-ov-bar button,
+.lp-ov-drop,
+.lp-ov-handle,
+.lp-ov-grip {
+  -webkit-app-region: no-drag;
+}
+.lp-ov-bar .lp-icon-btn {
+  width: 32px;
+  height: 32px;
+}
+.lp-ov-bar .lp-icon-btn .lp-icon {
+  width: 20px;
+  height: 20px;
+}
+.lp-ov-style .lp-ov-dot {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--line);
+}
+/* dark inks on the dark pill keep a visible edge */
+:root[data-scheme="dark"] .lp-ov-style .lp-ov-dot,
+:root[data-scheme="dark"] .lp-ov-swatch:not([aria-pressed="true"]) {
+  box-shadow: 0 0 0 1.5px var(--text);
+}
+.lp-ov-send[aria-busy="true"] {
+  opacity: 0.45;
+}
+.lp-ov-send {
+  height: 28px;
+  padding: 0 10px;
+  margin: 0 var(--gap-1);
+  flex: none;
+}
+
+/* option strip as small thumbs */
+.lp-ov-thumbs {
+  display: inline-flex;
+  gap: var(--gap-1);
+  margin: 0 var(--gap-1);
+  flex: none;
+}
+.lp-ov-thumbs:empty {
+  display: none;
+}
+.lp-ov-thumb {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--line);
+  flex: none;
+}
+.lp-ov-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+.lp-ov-thumb[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--surface-2), 0 0 0 3.5px var(--tally);
+}
+
+/* ---- panels that drop under the bar ---- */
+.lp-ov-drop {
+  position: absolute;
+  top: 54px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content; /* else left: 50% halves the room and the rows wrap */
+  max-width: calc(100% - 16px);
+  max-height: calc(100% - 62px);
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: var(--gap-2) var(--gap-3);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  box-shadow: 0 8px 28px var(--shadow);
+  animation: lp-pop 180ms var(--ease);
+  z-index: 3;
+}
+:root[data-scheme="dark"] .lp-ov-drop {
+  box-shadow: none;
+  border: 1px solid var(--line);
+}
+.lp-ov-drop[hidden] {
+  display: none;
+}
+/* the name of the control under the pointer, inside the window and over everything in it */
+.lp-ov-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 6;
+  max-width: calc(100% - 8px);
+  box-sizing: border-box;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--text);
+  color: var(--surface);
+  font-size: var(--font-caption, 12px);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.lp-ov-tip[hidden],
+.lp-ov.lp-ov-drawing .lp-ov-tip,
+.lp-ov.lp-ov-through .lp-ov-tip {
+  display: none;
+}
+
+/* the menu: each entry in words */
+.lp-ov-drop[data-for="more"] {
+  padding: var(--gap-1);
+}
+.lp-ov-menu {
+  display: flex;
+  flex-direction: column;
+}
+.lp-ov-item {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-3);
+  height: 36px;
+  padding: 0 var(--gap-3);
+  border-radius: 10px;
+  text-align: left;
+  white-space: nowrap;
+  flex: none;
+}
+/* in a window this low the list scrolls: half an entry at its foot says so */
+@media (max-height: 300px) {
+  .lp-ov-item {
+    height: 32px;
+  }
+}
+.lp-ov-item .lp-icon {
+  color: var(--text-dim);
+  flex: none;
+}
+.lp-ov-item span {
+  flex: 1;
+}
+.lp-ov-item:hover,
+.lp-ov-item:focus-visible {
+  background: var(--surface-3);
+}
+.lp-ov-item:disabled {
+  opacity: 0.38;
+}
+
+.lp-ov-swatches,
+.lp-ov-widths,
+.lp-ov-sizes {
+  display: flex;
+  gap: var(--gap-2);
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.lp-ov-widths {
+  margin-top: var(--gap-2);
+}
+.lp-ov-swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--swatch);
+  flex: none;
+}
+.lp-ov-swatch[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--surface-2), 0 0 0 3.5px var(--accent);
+}
+.lp-ov-width {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.lp-ov-width span {
+  display: block;
+  border-radius: 50%;
+  background: var(--text);
+}
+.lp-ov-width[aria-pressed="true"] span {
+  background: var(--accent);
+}
+.lp-ov-sizes .lp-chip {
+  height: 32px;
+}
+.lp-ov-slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-1);
+  font-size: var(--font-caption, 12px);
+  color: var(--text-dim);
+  font-variant-numeric: tabular-nums;
+  min-width: 180px;
+}
+.lp-ov-slider + .lp-ov-slider {
+  margin-top: var(--gap-3);
+}
+.lp-ov-slider input {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+/* the smallest window: every panel in at most two rows */
+@media (max-width: 340px) {
+  .lp-ov-swatches,
+  .lp-ov-sizes {
+    gap: var(--gap-1);
+  }
+  .lp-ov-sizes .lp-chip {
+    padding: 0 var(--gap-2);
+  }
+}
+
+/* ---- click-through handle: stays clickable, says how to get back ---- */
+.lp-ov-handle {
+  position: absolute;
+  top: var(--gap-2);
+  left: var(--gap-2);
+  max-width: calc(100% - 16px);
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  padding: 4px 10px 4px 6px;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--text);
+  box-shadow: 0 4px 16px var(--shadow);
+  font-size: var(--font-caption, 12px);
+  text-align: left;
+  z-index: 4;
+}
+:root[data-scheme="dark"] .lp-ov-handle {
+  box-shadow: none;
+  border: 1px solid var(--line);
+}
+.lp-ov-handle[hidden] {
+  display: none;
+}
+.lp-ov-handle-text {
+  font-weight: 600;
+  flex: none;
+}
+.lp-ov-handle-hint {
+  color: var(--text-dim);
+  white-space: normal;
+  min-width: 0;
+}
+
+/* ---- one status line: what became of a Send, a refused capture, the computer away ---- */
+.lp-ov-line {
+  position: absolute;
+  left: 50%;
+  bottom: var(--gap-2);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(420px, calc(100% - 24px));
+  max-height: 60%;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  line-height: 1.35;
+  text-wrap: balance;
+  cursor: pointer;
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: var(--font-caption, 12px);
+  text-align: center;
+  box-shadow: 0 4px 16px var(--shadow);
+  z-index: 4;
+}
+.lp-ov-line.warn {
+  color: var(--warn);
+}
+.lp-ov.lp-ov-drawing .lp-ov-line {
+  opacity: 0;
+  pointer-events: none;
+}
+:root[data-scheme="dark"] .lp-ov-line {
+  box-shadow: none;
+  border: 1px solid var(--line);
+}
+.lp-ov-unpaired {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--gap-4);
+  text-align: center;
+  color: var(--text);
+  background: var(--surface-2);
+  font-size: var(--font-body, 16px);
+}
+.lp-ov-line[hidden] {
+  display: none;
+}
+
+/* ---- the corner that sizes the window: a short arc along it, in the edge where there is one ---- */
+.lp-ov-grip {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 26px;
+  height: 26px;
+  cursor: nwse-resize;
+  opacity: 0;
+  transition: opacity 180ms var(--ease);
+  z-index: 7;
+}
+.lp-ov-grip::after {
+  content: "";
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  width: 14px;
+  height: 14px;
+  border: solid var(--text);
+  border-width: 0 2.5px 2.5px 0;
+  border-bottom-right-radius: 14px;
+  opacity: 0.55;
+}
+.lp-ov-grip:hover::after {
+  opacity: 1;
+}
+.lp-ov.lp-ov-hover .lp-ov-grip {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-ov-bar,
+  .lp-ov.lp-ov-hover .lp-ov-bar {
+    transform: translate(-50%, 0);
+  }
+}
+
+/* ---- main page while popped out ---- */
+.lp-popped {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-3);
+  background: color-mix(in srgb, var(--surface-2) 88%, transparent);
+  color: var(--text-dim);
+  z-index: 6;
+  text-align: center;
+  padding: var(--gap-4);
+}
+.lp-popped[hidden] {
+  display: none;
+}
+.lp-popped-title {
+  font-size: var(--font-body, 16px);
+  color: var(--text);
+}
+.lp-pop-note {
+  font-size: var(--font-caption, 12px);
+  color: var(--text-dim);
+  max-width: 320px;
+}
+.lp-pop-note a {
+  color: var(--accent);
+}
+
+/* phone-width browsers have no floating window to pop into, and the top bar has no room */
+@media (max-width: 600px) {
+  .lp-popout-btn {
+    display: none;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A clean modern website landing page mockup. A large wide hero area at the top showing a soft photographic scene of a sunlit mountain lake at dusk, with warm orange and blue tones. Beneath it, three tall rectangular cards in a row, each holding a simple flat illustration with grey bars and blocks, white background, minimal layout.\"},{\"prompt\":\"A clean modern website landing page mockup in a muted pastel palette. A wide hero panel at the top filled with a soft watercolour painting of rolling green hills under pale sky. Below, three upright cards side by side, each containing a thick grey bar at top and thin grey lines beneath, soft shadows.\"},{\"prompt\":\"A sleek dark-mode website landing page mockup. A wide hero panel at the top showing a moody cinematic night city skyline with glowing windows. Beneath it, three tall cards in a row with solid grey blocks and thin grey lines, lit with subtle teal highlights on a charcoal background.\"}],\"title\":\"Hero and three cards\",\"brief\":\"Website landing page mockup: a wide hero image panel above a row of three tall cards, clean minimal layout with grey text placeholders and a soft modern palette.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Top wide panel becomes a hero image picture filling the area.\"},{\"id\":\"I2\",\"summary\":\"Three tall cards sit in a row directly beneath the hero image.\"}]}",
+  "usage": {
+    "input_tokens": 844,
+    "output_tokens": 477,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1841
+}

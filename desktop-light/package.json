@@ -1,0 +1,27 @@
+{
+  "name": "livepad-desktop-light",
+  "version": "0.0.0",
+  "private": true,
+  "description": "LivePad desktop app on the system's own web view (Tauri 2): the web client in a window, plus a floating overlay",
+  "author": "Daniel O'Dea",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-seam.mjs && node scripts/gen-strings.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint seam scripts e2e strings.ts test",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@tauri-apps/cli": "2.13.0",
+    "@types/node": "20.19.43",
+    "esbuild": "0.28.2",
+    "eslint": "10.16.0",
+    "jsdom": "29.1.1",
+    "playwright-core": "1.66.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vitest": "4.1.12"
+  }
+}

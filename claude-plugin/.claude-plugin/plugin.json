@@ -1,0 +1,34 @@
+{
+  "name": "livepad",
+  "version": "0.1.0",
+  "description": "Shows the live LivePad page in a pane beside the chat: the drawing as pictures on graphics terminals and braille elsewhere, the options, the transcript line, and drawing with the mouse.",
+  "author": {
+    "name": "Daniel O'Dea"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "serverUrl": {
+      "type": "string",
+      "title": "LivePad server",
+      "description": "The LivePad server on this computer. The LIVEPAD_URL environment variable overrides it.",
+      "default": "http://127.0.0.1:7777"
+    },
+    "fallback": {
+      "type": "string",
+      "title": "Page drawing",
+      "description": "auto: pictures where the terminal draws them, braille elsewhere. pixels or braille: always that.",
+      "options": [
+        "auto",
+        "pixels",
+        "braille"
+      ],
+      "default": "auto"
+    }
+  },
+  "keywords": [
+    "livepad",
+    "drawing",
+    "pane"
+  ]
+}

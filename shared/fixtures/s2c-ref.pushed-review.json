@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "type": "ref.pushed",
+  "page": {
+    "id": "pg_4",
+    "aspect": 1.7778,
+    "title": "Kitchen, dusk",
+    "refImage": "refs/ref_2.png",
+    "review": {
+      "setId": "set_1",
+      "n": 1,
+      "verdict": "change",
+      "verdictT": 1797917800000,
+      "saved": {
+        "version": 1,
+        "t": 1797917806000
+      },
+      "pending": true,
+      "ai": {
+        "text": "Read it.",
+        "state": "seen",
+        "t": 1797917810000
+      }
+    }
+  }
+}

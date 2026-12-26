@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A simple grey pictogram-style standing figure with a round head, rectangular torso and arms, and long thin legs, the legs extended noticeably longer and slimmer than before, flat grey silhouette on a light grey background.\"},{\"prompt\":\"A minimal flat vector illustration of a standing figure with a round head and blocky body, slender tall legs stretching down, muted charcoal grey tones on a pale grey background, soft even lighting.\"},{\"prompt\":\"A matte clay-textured figurine of a standing person with a round head and boxy torso, long slim legs reaching further down, neutral grey palette on a soft off-white backdrop, gentle studio shadows.\"}],\"title\":\"Standing figure, long legs\",\"brief\":\"A minimal grey pictogram-style standing figure on a light grey page, with a round head, boxy torso and long thin legs; flat, clean, neutral palette.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Make the legs taller and thinner, extending them downward and narrowing their width.\"}]}",
+  "usage": {
+    "input_tokens": 1160,
+    "output_tokens": 347,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1494
+}

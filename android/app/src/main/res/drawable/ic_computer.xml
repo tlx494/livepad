@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols outlined "desktop_windows", weight 400, 24 px (Apache 2.0). Tinted at draw time. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M320,840L320,760L400,760L400,680L160,680Q127,680 103.500,656.500Q80,633 80,600L80,200Q80,167 103.500,143.500Q127,120 160,120L800,120Q833,120 856.500,143.500Q880,167 880,200L880,600Q880,633 856.500,656.500Q833,680 800,680L560,680L560,760L640,760L640,840L320,840ZM160,600L800,600L800,200L160,200L160,600Z" />
+</vector>

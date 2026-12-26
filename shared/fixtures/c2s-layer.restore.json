@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "type": "layer.restore",
+  "layer": {
+    "id": "ly_1_1",
+    "pageId": "pg_1",
+    "n": 1,
+    "t0": 0,
+    "t1": 1796883003000,
+    "hidden": true
+  },
+  "ids": [
+    "st_1",
+    "st_2"
+  ]
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+<title>LivePad</title>
+<link rel="stylesheet" href="app.css">
+<script src="connect.js" defer></script>
+</head>
+<body>
+<main>
+  <label><span id="l-link"></span><input id="link" type="text" autocomplete="off" spellcheck="false"><span id="h-link" class="dim"></span></label>
+  <label><span id="l-host"></span><input id="host" type="text" autocomplete="off" spellcheck="false"><span id="h-host" class="dim"></span></label>
+  <label><span id="l-token"></span><input id="token" type="text" autocomplete="off" spellcheck="false"></label>
+  <p id="err" class="err" role="alert"></p>
+  <div class="row"><button id="cancel"></button><button id="go" class="primary"></button></div>
+</main>
+</body>
+</html>

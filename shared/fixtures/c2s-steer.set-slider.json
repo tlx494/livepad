@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "type": "steer.set",
+  "pageId": "pg_1",
+  "slider": {
+    "id": "sl_1",
+    "value": 80
+  }
+}

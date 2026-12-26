@@ -1,0 +1,52 @@
+#!/usr/bin/env node
+// Put pictures up for him in LivePad and bring the app up on his phone at the first one.
+//   livepad-show <project> <title> <picture...>
+// A picture is a PNG, JPEG or WebP. Its name on the page is the file name; "Name=file.png" sets it.
+// --json prints the answer as JSON. docs/protocol.md "Round 7" describes what comes back.
+import { existsSync, realpathSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+
+// the command may be a link in some folder on the PATH
+const { adbPhone, adbShow, call, die, sleep } = await import(pathToFileURL(join(dirname(realpathSync(process.argv[1])), "lib.mjs")).href);
+
+const args = process.argv.slice(2);
+const asJson = args.includes("--json");
+const [project, title, ...files] = args.filter((a) => a !== "--json");
+if (!project || !title || files.length === 0) die("usage: livepad-show <project> <title> <picture...>   (Name=file.png names a picture)", 2);
+
+const pictures = files.map((f) => {
+  const at = f.indexOf("=");
+  const named = at > 0 && !existsSync(f);
+  const path = resolve(named ? f.slice(at + 1) : f);
+  if (!existsSync(path)) die(`${path}: no such file`);
+  return named ? { path, title: f.slice(0, at) } : { path };
+});
+
+const r = await call("/api/local/show", { project, title, pictures });
+if (r.phone.how === "none") {
+  const phone = adbPhone();
+  if (phone && adbShow(phone, r.set)) {
+    for (let i = 0; i < 20 && r.phone.how === "none"; i++) {
+      await sleep(400);
+      const now = (await call(`/api/local/show/${r.set.id}`)).set;
+      if (now.phone) r.phone = { how: now.phone.how, via: "adb" };
+    }
+  }
+}
+
+const SAID = {
+  opened: "LivePad is open on the phone at the first picture.",
+  waiting: "He is in the middle of something in LivePad. It opens when he pauses.",
+  notice: "The phone shows a notification he can tap.",
+  locked: "The phone was locked: the screen is on, and the pictures open when he unlocks it.",
+  quiet: "Not a moment to interrupt (night, a call or Do not disturb): a silent notification.",
+  none: "The phone did not answer. The pictures come up when he next opens LivePad, for 24 hours.",
+};
+if (asJson) console.log(JSON.stringify(r));
+else {
+  console.log(`${SAID[r.phone.how]}${r.phone.via ? ` (${r.phone.via})` : ""}`);
+  console.log(`set      ${r.set.id}`);
+  for (const p of r.set.pictures) console.log(`  ${r.set.id}.${p.n}  ${p.title ?? ""}`);
+  console.log(`stream   ${r.stream}`);
+}

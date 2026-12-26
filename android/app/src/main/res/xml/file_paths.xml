@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider roots: exported PNGs for the share sheet, and camera captures for "Add picture". -->
+<paths>
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="camera" path="camera/" />
+</paths>

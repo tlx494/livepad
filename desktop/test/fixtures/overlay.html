@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LivePad overlay fixture</title>
+<!-- Stands in for builder W's overlay view: speaks the host seam (window.livepadHost)
+     and draws ink with pointer events on a transparent page. Served by e2e/fake-server.mjs. -->
+<style>
+  html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+  canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; touch-action: none; }
+  #bar { position: fixed; left: 0; right: 0; top: 0; height: 28px; -webkit-app-region: drag; background: rgba(0, 0, 0, 0.0); }
+  #handle { position: fixed; left: 8px; top: 34px; width: 120px; height: 28px; border-radius: 14px; background: #0a7cff; display: none; }
+  body.ct #handle { display: block; }
+  body.main { background: #ffffff; font: 14px system-ui; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="bar"></div>
+<div id="handle" data-lp-clickable></div>
+<script>
+  const overlay = new URLSearchParams(location.search).get("view") === "overlay";
+  if (!overlay) document.body.classList.add("main");
+  const c = document.getElementById("c");
+  const ctx = c.getContext("2d");
+  const fx = (window.__fixture = { overlay, strokes: [], downs: [], host: !!window.livepadHost, states: [], commands: [] });
+  function size() {
+    c.width = innerWidth * devicePixelRatio;
+    c.height = innerHeight * devicePixelRatio;
+    redraw();
+  }
+  function redraw() {
+    ctx.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    for (const s of fx.strokes) {
+      ctx.strokeStyle = "#ff2d55";
+      ctx.lineWidth = 10;
+      ctx.beginPath();
+      s.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.stroke();
+    }
+  }
+  let cur = null;
+  c.addEventListener("pointerdown", (e) => {
+    fx.downs.push({ x: e.clientX, y: e.clientY, type: e.pointerType, pressure: e.pressure, t: Date.now() });
+    cur = [[e.clientX, e.clientY]];
+    fx.strokes.push(cur);
+  });
+  c.addEventListener("pointermove", (e) => {
+    if (!cur) return;
+    cur.push([e.clientX, e.clientY]);
+    redraw();
+  });
+  addEventListener("pointerup", () => (cur = null));
+  addEventListener("resize", size);
+  size();
+  if (window.livepadHost) {
+    window.livepadHost.onState((s) => {
+      fx.states.push(s);
+      document.body.classList.toggle("ct", s.clickThrough);
+    });
+    document.body.classList.toggle("ct", window.livepadHost.state().clickThrough);
+    document.getElementById("handle").addEventListener("click", () => window.livepadHost.setClickThrough(false));
+  }
+  for (const k of ["capture", "popout"]) addEventListener(`livepadhost:${k}`, () => fx.commands.push(k));
+</script>
+</body>
+</html>

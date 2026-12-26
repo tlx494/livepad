@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "page.delete",
+    "pageId": "pg_2"
+  },
+  "rev": 21,
+  "by": "cl_phone_1"
+}

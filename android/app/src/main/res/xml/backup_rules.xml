@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 10-11 (API 29-30): exclude DataStore (pairing token) and diagnostics from Auto Backup. -->
+<full-backup-content>
+    <exclude domain="file" path="datastore/" />
+    <exclude domain="file" path="diag/" />
+</full-backup-content>

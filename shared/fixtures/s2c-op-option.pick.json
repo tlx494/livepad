@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "option.pick",
+    "optionId": "op_r1_2",
+    "opacity": 0.5,
+    "image": "gens/rd_1/op_r1_2.png"
+  },
+  "rev": 23,
+  "by": "cl_phone_1"
+}

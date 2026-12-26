@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "type": "round.started",
+  "round": {
+    "id": "rd_3",
+    "pageId": "pg_1",
+    "mode": "live",
+    "t": 1796883031000,
+    "options": [
+      {
+        "id": "op_r3_1",
+        "roundId": "rd_3",
+        "slot": 0,
+        "status": "pending",
+        "source": "gen"
+      },
+      {
+        "id": "op_r3_2",
+        "roundId": "rd_3",
+        "slot": 1,
+        "status": "pending",
+        "source": "gen"
+      }
+    ]
+  }
+}

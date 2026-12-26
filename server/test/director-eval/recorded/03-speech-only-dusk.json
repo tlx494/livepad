@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A small pale house with a square window and a tall rectangular door sits on a flat ground line, with a pointed roof and a round sun in the upper right sky. Two pointed mountain ridges rise behind the house across the page. The whole scene is painted in dim dusk colours: deep blue sky, purple-grey mountains, warm faint orange glow near the horizon, soft muted lighting.\"},{\"prompt\":\"A small pale house with a square window and a tall rectangular door sits on a flat ground line, with a pointed roof and a round sun in the upper right sky. Two pointed mountain ridges rise behind the house across the page. Dusk watercolour style, soft washes of indigo and muted violet, gentle gradient sky fading to amber at the horizon.\"},{\"prompt\":\"A small house with a square window and a tall rectangular door stands on a flat ground line, with a pointed roof and a round moon in the upper right sky. Two jagged mountain ridges rise behind it. Dusk illustration with a cool blue-grey palette, dim evening light, subtle stars scattered in the dark sky.\"}],\"title\":\"Dusk house, mountain ridge\",\"brief\":\"A simple house under mountains with a round sun in the sky, drawn in ink lines. Dusk mood: darker, deep blue and muted purple palette with soft evening light.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Mountain ridges drawn across the page behind the house as the base landscape.\"},{\"id\":\"I2\",\"summary\":\"House with window and door, pointed roof and round sun in the upper right.\"},{\"id\":\"I3\",\"summary\":\"Whole picture made darker, evoking dusk lighting and palette.\"}]}",
+  "usage": {
+    "input_tokens": 850,
+    "output_tokens": 560,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1373
+}

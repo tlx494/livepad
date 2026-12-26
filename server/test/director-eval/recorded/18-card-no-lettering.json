@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A cosy wooden cabin in fresh snow, like a Christmas card. A steep pitched roof heavy with snow, a small square window with warm yellow light glowing inside, and a tall plank door in the centre of the front wall. Soft falling snowflakes, pine trees dusted with white, gentle winter dusk.\"},{\"prompt\":\"A cosy wooden cabin in fresh snow, Christmas card illustration style. Steep snowy roof, small square window glowing warm amber, tall door centred on the front. Flat gouache colours in deep green, cream and red accents, soft snowfall, festive and warm.\"},{\"prompt\":\"A cosy log cabin in deep snow, photographed as a Christmas card scene. Snow-laden steep roof, a small square window lit warmly from within, a tall door in the middle. Cool blue evening light, soft bokeh snowflakes, cinematic and calm.\"}],\"title\":\"Snow cabin, Christmas card\",\"brief\":\"A cosy snowy cabin with a steep roof, square window and tall door, like a Christmas card. Warm, festive, soft winter palette.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Make the house a cosy cabin in snow, styled like a Christmas card, with warm festive mood.\"}]}",
+  "usage": {
+    "input_tokens": 788,
+    "output_tokens": 433,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1532
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The round plus of the gallery, for the home-screen shortcut. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:width="48dp" android:height="48dp" />
+            <solid android:color="#0A6CFF" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_add_white" android:gravity="center" android:width="24dp" android:height="24dp" />
+</layer-list>

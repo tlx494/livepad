@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window behind Compose: the Native surface, so launch shows no flash of the wrong theme. -->
+    <style name="Theme.LivePad" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/lp_surface</item>
+        <item name="android:colorAccent">@color/lp_accent</item>
+    </style>
+</resources>

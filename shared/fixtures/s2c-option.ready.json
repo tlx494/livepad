@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "type": "option.ready",
+  "roundId": "rd_3",
+  "option": {
+    "id": "op_r3_1",
+    "roundId": "rd_3",
+    "slot": 0,
+    "status": "ready",
+    "image": "gens/rd_3/op_r3_1.png",
+    "prompt": "big toothy grin, open mouth",
+    "source": "gen"
+  }
+}

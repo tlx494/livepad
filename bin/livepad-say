@@ -1,0 +1,41 @@
+#!/usr/bin/env node
+// Answer his feedback under the picture it is about, where he sees it on the phone.
+//   livepad-say <setId>.<n> [text] --seen|--working|--done [--picture <file>]
+// <setId> alone answers under every picture of the set. --picture puts what was built at the end of the set and
+// tells the phone, as livepad-show does. --json prints the answer. docs/protocol.md "Round 7".
+import { existsSync, realpathSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+
+const { call, die } = await import(pathToFileURL(join(dirname(realpathSync(process.argv[1])), "lib.mjs")).href);
+
+const USAGE = "usage: livepad-say <setId>.<n> [text] --seen|--working|--done [--picture <file>]";
+const words = [];
+let state;
+let picture;
+let asJson = false;
+for (let i = 2; i < process.argv.length; i++) {
+  const a = process.argv[i];
+  if (a === "--json") asJson = true;
+  else if (["--seen", "--working", "--done"].includes(a)) state = a.slice(2);
+  else if (a === "--picture") picture = process.argv[++i] ?? die(USAGE, 2);
+  else if (a.startsWith("--")) die(USAGE, 2);
+  else words.push(a);
+}
+const [id, ...text] = words;
+if (!id || !state) die(USAGE, 2);
+
+let file;
+if (picture) {
+  const at = picture.indexOf("=");
+  const named = at > 0 && !existsSync(picture);
+  const path = resolve(named ? picture.slice(at + 1) : picture);
+  if (!existsSync(path)) die(`${path}: no such file`);
+  file = named ? { path, title: picture.slice(0, at) } : { path };
+}
+const r = await call("/api/local/review/say", { id, state, text: text.join(" "), ...(file ? { picture: file } : {}) });
+if (asJson) console.log(JSON.stringify(r));
+else {
+  console.log(`said under ${r.said.join(", ")}`);
+  if (r.added) console.log(`added ${r.added}, phone: ${r.phone.how}`);
+}

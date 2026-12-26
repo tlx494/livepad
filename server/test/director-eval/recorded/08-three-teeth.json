@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A simple line-drawn human face in profile-free front view, an oval head outline with a wide open mouth showing just three large, sharp white teeth along the upper and lower edge, clean black ink on white paper.\"},{\"prompt\":\"A front-view face drawn as an oval head with a wide open mouth holding three big, blunt white teeth, rendered in soft watercolour washes of warm peach and grey on cream paper.\"},{\"prompt\":\"An oval head seen from the front with a wide open mouth showing three big, bold teeth, drawn in bold charcoal strokes with a moody, low-contrast grey palette on off-white paper.\"}],\"title\":\"Oval face, three teeth\",\"brief\":\"A front-facing human face sketch: an oval head outline with a wide open mouth showing three big teeth. Simple ink line drawing, black on white, calm and playful mood.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Plain oval head outline drawn, nothing said yet; keep it as a simple face shape.\"},{\"id\":\"I2\",\"summary\":\"Mouth has just three big teeth, not many small ones; teeth are large and few.\"}]}",
+  "usage": {
+    "input_tokens": 1122,
+    "output_tokens": 717,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 2863
+}

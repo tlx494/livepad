@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src ipc: http://ipc.localhost">
+<title>LivePad</title>
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+<script src="message.js" defer></script>
+</head>
+<body>
+<main>
+  <div id="spin" class="spin" hidden></div>
+  <p id="text"></p>
+  <div class="row"><button id="other" hidden></button><button id="retry" class="primary" hidden></button></div>
+</main>
+</body>
+</html>

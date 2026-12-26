@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"The top of a grey figure's head, bare smooth grey skin with a plain flat grey render, where the hat used to be, blending into the head below.\"},{\"prompt\":\"The crown of a grey figure's head, bare smooth grey skin in a flat grey render style, softly shaded to match the head below and the surrounding grey background.\"}],\"title\":\"Grey figure, hat removed\",\"brief\":\"A grey figure in a long coat on a plain grey ground, flat grey render with simple geometric forms and a muted palette.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Remove the hat; fill the selected area with bare grey head top blending into the head below.\"}]}",
+  "usage": {
+    "input_tokens": 1064,
+    "output_tokens": 224,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1328
+}

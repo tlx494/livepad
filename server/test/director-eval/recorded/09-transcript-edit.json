@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A simple house drawn in clean black line art on white paper, with a triangular roof, a large square front wall, a square window on the left and a tall blue door in the centre of the wall at the bottom.\"},{\"prompt\":\"A minimal flat illustration of a cottage with a pointed roof and a square window, its tall door painted bright blue, soft pastel background, clean vector style.\"},{\"prompt\":\"A hand-inked sketch-style illustration of a small house with a steep roof, one square window and a bright blue door, warm muted palette, gentle daylight.\"}],\"title\":\"House with blue door\",\"brief\":\"A simple house with a pointed roof, square window and tall door, drawn in black line art on white paper, with the door to be blue. Clean, minimal, friendly mood.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Make the door blue, applied to the tall door in the lower centre of the house.\"}]}",
+  "usage": {
+    "input_tokens": 769,
+    "output_tokens": 303,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1500
+}

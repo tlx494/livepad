@@ -1,0 +1,42 @@
+# Benchmark phrases in the style people use while drawing. One per line.
+# Rendered with `say -v Karen -o` (Australian English) by build.mjs.
+this should be much longer
+a big toothy grin
+make the Reedmen taller
+move this over here
+make this arm a bit thinner
+put a hat on that one
+the Gardener should be further away
+Meg Berry needs a bigger apron
+give the Juggling Woman a longer dress
+this bit here should be darker
+make that line straighter
+can you make the eyes bigger
+add some flour to the van
+the sky should be orange at the top
+put a window here and another one there
+this is the door
+make it look older and more worn
+the Reedmen walk in a line along the path
+I want the background to fade out
+this one is good, keep going with that
+no, more like the second option
+make the head smaller than the body
+the Gardener has really muddy boots
+shift everything to the left a little
+these two should be the same height
+the Juggling Woman stands on the table
+draw a fence along here
+Meg Berry holds a tray in one hand
+make the shadows softer
+that should be a flour barrow on the path
+put the title in the middle of the page
+the menu goes along the top
+make the buttons rounder
+this section should scroll sideways
+use a darker red for the stripes
+the Reedmen have ribbons on their hats
+crop it just above the knees
+turn the whole thing a bit to the right
+it needs more space between these
+yes, exactly like that

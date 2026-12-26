@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A lighthouse on a rocky cliff at night under a full moon, moody oil painting, with a seagull gliding in the dark sky at the upper right, wings spread, painted in soft dark blue and grey tones. Warm lamp light glows from the lighthouse top.\"},{\"prompt\":\"Same lighthouse on a rocky cliff at night under a full moon, rendered as a watercolour painting with soft washed blues, with a small seagull flying in the sky at the upper right, wings spread. Warm lamp glow at the lighthouse top.\"},{\"prompt\":\"Same lighthouse on a rocky cliff at night, stormy sky with dramatic moody light, and a seagull flying through the clouds at the upper right, wings spread. Warm lamp light glows from the lighthouse top.\"}],\"title\":\"\",\"brief\":\"A lighthouse on a rocky cliff at night, moody oil painting, deep blues and warm lamp light, with a seagull in the sky.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Add a seagull in the sky at the upper right, drawn as a gull in flight.\"}]}",
+  "usage": {
+    "input_tokens": 1382,
+    "output_tokens": 376,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1611
+}

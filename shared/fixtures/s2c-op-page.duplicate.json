@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "page.duplicate",
+    "pageId": "pg_1",
+    "newId": "pg_7",
+    "content": {
+      "page": {
+        "id": "pg_7",
+        "aspect": 0.75
+      },
+      "index": 2,
+      "strokes": []
+    }
+  },
+  "rev": 31,
+  "by": "phone-1"
+}

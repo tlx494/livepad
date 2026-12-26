@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "own-pages",
+  "description": "The app's own message and connect pages. The chosen server's pages are granted at run time (src/windows.rs).",
+  "windows": ["main", "connect"],
+  "permissions": ["allow-app-strings", "allow-app-retry", "allow-app-parse-link", "allow-app-connect", "allow-app-connect-other", "allow-app-cancel"]
+}

@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "option.pick",
+    "optionId": "op_r1_2",
+    "opacity": 1,
+    "image": "gens/rd_1/op_r1_2.png",
+    "pageId": "pg_1",
+    "layer": {
+      "id": "ly_1_2",
+      "pageId": "pg_1",
+      "n": 2,
+      "t0": 1796883003000,
+      "roundId": "rd_1"
+    }
+  },
+  "rev": 31,
+  "by": "phone-1",
+  "t": 1797248920000
+}

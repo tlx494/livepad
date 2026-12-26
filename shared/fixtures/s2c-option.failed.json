@@ -1,0 +1,7 @@
+{
+  "v": 1,
+  "type": "option.failed",
+  "roundId": "rd_3",
+  "optionId": "op_r3_2",
+  "reason": "provider timeout"
+}

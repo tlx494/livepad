@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only what XML needs (window, icon). Everything Compose draws comes from ui/theme/Theme.kt. -->
+    <color name="lp_surface">#FFFFFFFF</color>
+    <color name="lp_accent">#FF0A7CFF</color>
+</resources>

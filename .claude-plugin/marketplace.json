@@ -1,0 +1,14 @@
+{
+  "name": "livepad",
+  "owner": {
+    "name": "Daniel O'Dea"
+  },
+  "description": "The LivePad pane for Claude Code.",
+  "plugins": [
+    {
+      "name": "livepad",
+      "source": "./claude-plugin",
+      "description": "The live LivePad page in a Claude Code pane: pictures or braille, options, transcript line, and drawing with the mouse."
+    }
+  ]
+}

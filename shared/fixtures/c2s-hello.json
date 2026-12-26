@@ -1,0 +1,8 @@
+{
+  "v": 1,
+  "type": "hello",
+  "role": "phone",
+  "clientId": "cl_phone_1",
+  "sessionId": "ses_1",
+  "clientMono": 123456789
+}

@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "type": "layer.show",
+  "pageId": "pg_1",
+  "ids": [
+    "ly_1_1",
+    "im_1",
+    "picture"
+  ],
+  "on": false
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, plays behind a long market stall that runs along the bottom of the picture. Pale morning sky.\"},{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, plays behind a long market stall, in a warm yellow evening palette.\"},{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, plays behind a long market stall, as an ink and wash drawing in cool greens.\"}],\"title\":\"Reedman behind stall\",\"brief\":\"A reed musician with a straw basket for a hat plays behind a market stall. Painterly.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"A Reedman playing behind the stall, placed where the figure is drawn.\"}]}",
+  "usage": {
+    "input_tokens": 1093,
+    "output_tokens": 504,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1361
+}

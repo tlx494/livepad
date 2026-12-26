@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A cheerful baker in a white coat dusted with flour, with a tall paper hat and big oven gloves, waits beside a brick oven. Clear daylight, gentle colours.\"},{\"prompt\":\"A cheerful baker in a white coat dusted with flour, with a tall paper hat and big oven gloves, waits beside a brick oven, in misty dawn light with a cool palette.\"},{\"prompt\":\"A cheerful baker in a white coat dusted with flour, with a tall paper hat and big oven gloves, waits beside a brick oven, as an ink and wash illustration with few details.\"}],\"title\":\"Meg Berry waiting\",\"brief\":\"A baker in a white coat and a tall paper hat waits beside a brick oven. Gentle daylight.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Meg Berry in her paper hat, waiting beside the oven.\"}]}",
+  "usage": {
+    "input_tokens": 1098,
+    "output_tokens": 494,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1430
+}

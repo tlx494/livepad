@@ -1,0 +1,34 @@
+{
+  "state": {
+    "id": "ses_2",
+    "title": "Untitled",
+    "rev": 0,
+    "pages": [
+      {
+        "id": "pg_1",
+        "aspect": 0.75
+      }
+    ],
+    "currentPageId": "pg_1",
+    "strokes": [],
+    "selections": [],
+    "segments": [],
+    "rounds": [],
+    "intents": [],
+    "live": false,
+    "budget": {
+      "sessionAud": 0,
+      "capSessionAud": 3,
+      "dayAud": 0,
+      "capDayAud": 8,
+      "paused": true
+    },
+    "gpu": "cold"
+  },
+  "files": [
+    {
+      "path": "refs/im_0a1b2c3d4e5f6071.png",
+      "bytes": 48211
+    }
+  ]
+}

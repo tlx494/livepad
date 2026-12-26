@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "stroke.erase",
+    "ids": [
+      "st_1"
+    ]
+  },
+  "rev": 19,
+  "by": "cl_web_1"
+}

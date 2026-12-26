@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "type": "transcript.final",
+  "segment": {
+    "id": "seg_7",
+    "text": "lower",
+    "final": true,
+    "pageId": "pg_4",
+    "t0": 1797917801000,
+    "t1": 1797917801400,
+    "words": [
+      {
+        "w": "lower",
+        "t0": 1797917801000,
+        "t1": 1797917801400
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A simple house with a steep triangular roof, a large rectangular front wall, a square window on the left and a tall rectangular door in the centre, drawn in clean black ink lines on plain white paper, minimal and flat.\"},{\"prompt\":\"A simple house with a steep triangular roof, a large rectangular front wall, a square window on the left and a tall rectangular door in the centre, rendered as a soft watercolour illustration with muted warm tones on off-white paper.\"},{\"prompt\":\"A simple house with a steep triangular roof, a large rectangular front wall, a square window on the left and a tall rectangular door in the centre, shown as a cosy pastel children's storybook picture with gentle lighting.\"}],\"title\":\"Simple house outline\",\"brief\":\"A simple front-view house with a steep roof, square window and tall door. Minimal line-drawing style on plain paper, clean and calm, neutral palette.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Settled house drawing with no speech; render the sketched house as drawn, adding no extra content.\"}]}",
+  "usage": {
+    "input_tokens": 730,
+    "output_tokens": 356,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1500
+}

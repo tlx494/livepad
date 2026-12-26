@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  LivePad talks to the paired computer over plain ws:// and http:// on the user's home Wi-Fi
+  (arbitrary RFC 1918 IPv4 / ULA IPv6 / .local addresses). Android's XML schema has no CIDR
+  syntax for private IP ranges, so private-network-only cleartext is enforced in net/PrivateNetwork.kt
+  on both hostnames and resolved socket addresses in LivePadClient's sole OkHttpClient.
+  Public HTTPS uses system trust anchors only; danielodea.com forbids cleartext at the OS layer too.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">danielodea.com</domain>
+    </domain-config>
+</network-security-config>

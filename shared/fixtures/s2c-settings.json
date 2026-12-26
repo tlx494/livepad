@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "type": "settings",
+  "settings": {
+    "options": 4,
+    "warmOnOpen": true,
+    "capSessionAud": 3,
+    "capDayAud": 8,
+    "penIdleMs": 1200,
+    "secondGpu": false
+  }
+}

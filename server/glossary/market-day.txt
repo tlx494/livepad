@@ -1,0 +1,13 @@
+# Market Day, a made-up story: an example of the names passed to speech-to-text as hints and to the director.
+# One term per line, or "Name: what it looks like" (the image model has never heard the name;
+# the director writes the look into the prompt). Lines starting with # are comments. Under 100 terms.
+# A seed only: data/projects/market-day/names.json wins once it exists (web names editor, livepad_set_name).
+Reedmen: short round musicians woven from river reeds, puffed cheeks, tiny brass trumpets, an upturned straw basket for a hat
+Meg Berry: a cheerful baker in a white coat dusted with flour, a tall paper hat and big oven gloves
+Juggling Woman: a young acrobat in a yellow suit with five oranges in the air above her
+Gardener: a small round man in a patched brown apron with a huge watering can, muddy boots and a beard full of leaves
+Market Day
+flour barrow
+cake stand
+bakery
+recipe

@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "type": "budget",
+  "budget": {
+    "sessionAud": 0.42,
+    "capSessionAud": 5,
+    "dayAud": 1.87,
+    "capDayAud": 20,
+    "paused": true
+  }
+}

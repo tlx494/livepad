@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>LivePad listens while you draw so your words can steer the picture options.</string>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>LivePad looks for your phone and other computers on this network, so that a drawing on one shows on the other.</string>
+  <key>NSBonjourServices</key>
+  <array>
+    <string>_livepad._tcp</string>
+  </array>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>LivePad saves the pictures you export in Downloads.</string>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSAppTransportSecurity</key>
+  <dict>
+    <key>NSAllowsLocalNetworking</key>
+    <true/>
+    <key>NSAllowsArbitraryLoadsInWebContent</key>
+    <true/>
+  </dict>
+</dict>
+</plist>

@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, now taller and thinner, standing in a wide green valley under a pale sky. The outline follows the drawn figure.\"},{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, stretched taller and more slender, in soft watercolour with green and straw tones.\"},{\"prompt\":\"A short round musician woven from river reeds, with puffed cheeks, a tiny brass trumpet and an upturned straw basket for a hat, tall and thin, as a bold gouache picture with a deep blue sky.\"}],\"title\":\"Reed player, valley\",\"brief\":\"A reed musician with a straw basket for a hat, made taller and thinner. Watercolour, greens and straw.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Make the Reedmen figure taller and thinner, matching the drawn outline.\"}]}",
+  "usage": {
+    "input_tokens": 1095,
+    "output_tokens": 462,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1540
+}

@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A simple stick-figure style human figure standing upright with a round head, arms and legs, its right arm stretched far out to the side and extended much longer, reaching toward the right edge of the page. Plain white paper background, black ink pen-drawn look, minimal clean line art.\"},{\"prompt\":\"A lanky standing person with a round head and thin limbs, one arm stretched dramatically long to the right, fingers reaching far across the frame. Soft watercolor wash in muted grey and warm ochre on white paper, gentle and calm mood.\"},{\"prompt\":\"A thin stick-like human figure with a circular head, one arm extended a very long way to the right toward the edge. Bold charcoal sketch on off-white paper, high contrast, dramatic simple composition.\"}],\"title\":\"Long-armed stick figure\",\"brief\":\"A standing stick figure with one arm stretched far to the right, drawn in simple black line art on blank white paper, minimal and clean.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Group 1 is a standing stick figure with head, body and legs; no speech attached.\"},{\"id\":\"I2\",\"summary\":\"The right arm, drawn as group 2, should be much longer, reaching far to the right.\"}]}",
+  "usage": {
+    "input_tokens": 1080,
+    "output_tokens": 409,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1668
+}

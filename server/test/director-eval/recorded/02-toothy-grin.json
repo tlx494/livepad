@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A cheerful round face drawn as a simple cartoon head with two small round eyes and a wide open mouth in a big toothy grin, many small white teeth showing, the mouth as wide and tilted as the curve, on plain white paper with bold black ink outlines and soft pastel colours.\"},{\"prompt\":\"A cheerful round cartoon face with two small round eyes and a big toothy grin, an open mouth full of small white teeth, rendered as a glossy yellow emoji-style character with soft lighting on a clean white background.\"},{\"prompt\":\"A friendly round face in a hand-drawn ink and watercolour style, two small round eyes and a broad open grin showing many small teeth, warm muted palette on off-white paper.\"}],\"title\":\"Grinning round face\",\"brief\":\"A round cartoon face with two small round eyes and a big toothy open grin, bold ink outlines, cheerful mood, clean pastel palette on white paper.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Round face outline with two eyes and a simple curved mouth line, no speech.\"},{\"id\":\"I2\",\"summary\":\"Mouth becomes a big open toothy grin with many small teeth, as wide as the curve.\"}]}",
+  "usage": {
+    "input_tokens": 1120,
+    "output_tokens": 405,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1489
+}

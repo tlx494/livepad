@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Worded to docs/voice.md. The paired machine is "the computer" (any of Mac, Windows, Linux), never "the Mac". -->
+<resources>
+    <string name="app_name">LivePad</string>
+
+    <!-- Pairing -->
+    <string name="pair_title">Pair a computer</string>
+    <string name="pair_where">Press the QR button in LivePad on the computer.</string>
+    <string name="pair_scan">Scan code</string>
+    <string name="pair_enter">Enter code</string>
+    <string name="pair_checking">Connecting</string>
+    <!-- a pairing link opened from another app: %1$s is the computer's name, then its address -->
+    <string name="pair_link_title_fmt">Pair with %1$s?</string>
+    <string name="pair_link_body_fmt">This link points to %1$s. The computer there gets the designs on this phone and hears its mic.</string>
+    <string name="pair_open_settings">Open settings</string>
+    <!-- why it did not pair: each cause has its own line -->
+    <string name="pair_network_denied">LivePad may not reach your Wi-Fi. Allow Nearby devices in its permissions.</string>
+    <string name="pair_no_wifi">This phone is not on Wi-Fi. Join the network the computer is on.</string>
+    <string name="pair_unreachable">The computer is not answering. Check it is awake and on this Wi-Fi.</string>
+    <string name="pair_not_livepad">That address answers, but it is not LivePad.</string>
+    <string name="pair_outdated">LivePad on the computer is too old for this code. Update it, or scan instead.</string>
+    <string name="pair_wrong_code">That is not the code the computer shows now.</string>
+    <string name="pair_wait_fmt">Too many tries. Wait %1$d s for a new code.</string>
+    <string name="pair_refused">The computer does not take that code any more. Scan the one it shows now.</string>
+    <!-- scanner -->
+    <string name="scan_looking">Looking for a code</string>
+    <string name="scan_where">Looking for a code. On the computer, press the QR button in LivePad.</string>
+    <string name="scan_foreign">That is not a LivePad code</string>
+    <string name="scan_torch_on">Turn the light on</string>
+    <string name="scan_torch_off">Turn the light off</string>
+    <string name="scan_no_camera">Scanning needs the camera, and LivePad may not use it yet.</string>
+    <string name="scan_allow">Allow camera</string>
+    <!-- six digits -->
+    <string name="code_type">Type the six digits the computer shows.</string>
+    <string name="code_type_on_fmt">Type the six digits %1$s shows.</string>
+    <string name="code_field">Six-digit code</string>
+    <string name="code_pick">Now tap your computer.</string>
+    <string name="code_searching">Looking for computers on this Wi-Fi</string>
+    <string name="code_none">No computer found on this Wi-Fi.</string>
+    <string name="code_address">Type the address instead</string>
+    <string name="code_list">Show computers found</string>
+    <string name="code_address_label">Address, under Trouble? on the computer</string>
+    <string name="code_address_bad">An address looks like 192.168.1.20:7777.</string>
+
+    <!-- Top bar -->
+    <string name="title_open_gallery">Open the Gallery</string>
+    <string name="page_open_desc">Page %1$d of %2$d, open pages</string>
+    <string name="live">Live options</string>
+    <string name="send">Send page to AI</string>
+    <string name="send_desc">Send this page and your words to the AI session on the computer</string>
+    <!-- the spend on this design, small under its name -->
+    <string name="spent_fmt">%1$s spent</string>
+
+    <!-- The panel under the page (for TalkBack) -->
+    <string name="sheet_name">Panel with tools and options</string>
+    <string name="sheet_low">Closed</string>
+    <string name="sheet_middle">Tools and options</string>
+    <string name="sheet_high">Tools, options and sliders</string>
+    <string name="sheet_more">Show more</string>
+    <string name="sheet_less">Show less</string>
+
+    <!-- Tools -->
+    <string name="tool_pen">Pen</string>
+    <string name="tool_highlighter">Highlighter</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_examine">Examine</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="style_desc">Colour and width</string>
+    <string name="colour_fmt">Colour %1$d</string>
+    <string name="width_label">Width</string>
+    <string name="page_fmt">%1$d/%2$d</string>
+    <string name="fit_view">Fit</string>
+
+    <!-- Sliders (the same words as web/src/strings.ts, steer) -->
+    <string name="steer_title">Sliders</string>
+    <string name="auto_title">Name it for me</string>
+    <string name="steer_change">Change</string>
+    <string name="steer_stays_fmt">Change stays at %1$d</string>
+    <string name="steer_kept">Stays here for the next pictures</string>
+    <string name="steer_low">A little</string>
+    <string name="steer_high">A lot</string>
+    <string name="steer_empty">Sliders for your drawing come with the first options.</string>
+    <string name="steer_more">More</string>
+    <string name="steer_own">Your own, like “a 70s poster”</string>
+    <string name="steer_own_label">Your own slider</string>
+    <string name="steer_add">Add</string>
+    <string name="steer_name_fmt">%1$s to %2$s</string>
+    <string name="steer_lock_fmt">Keep %1$s for the next pictures</string>
+    <string name="steer_unlock_fmt">Let the AI set %1$s again</string>
+    <string name="steer_reset">Reset</string>
+
+    <!-- Mic -->
+    <string name="mic_on">Mic on, tap to stop</string>
+    <string name="mic_on_computer">Mic on, the computer listens, tap to stop</string>
+    <string name="mic_on_phone">Mic on, this phone listens, tap to stop</string>
+    <string name="mic_off">Mic off, tap to start</string>
+    <string name="mic_doubled">The computer hears you too, so this mic is off.</string>
+    <string name="mic_idle">Mic off after 10 quiet minutes.</string>
+    <string name="mic_blocked">No sound. Check the mic is not covered.</string>
+    <string name="mic_denied">Mic access is off. Turn it on in Android settings, Apps, LivePad.</string>
+    <string name="mic_open_settings">Open settings</string>
+    <string name="mic_start">Start the mic</string>
+    <string name="mic_no_recogniser">This phone has no speech-to-text of its own. Speech needs a paired computer.</string>
+    <string name="mic_no_recogniser_paired">This phone has no speech-to-text of its own. The mic works when the computer is connected and has it.</string>
+    <string name="mic_pack_missing">Speech on this phone needs the %1$s language pack.</string>
+    <string name="mic_pack_download">Download</string>
+    <string name="mic_pack_loading">%1$s language pack downloading</string>
+    <string name="mic_pack_loading_fmt">%1$s language pack downloading, %2$d %%</string>
+    <string name="mic_pack_scheduled">Android is downloading the %1$s language pack. The mic works once it is here.</string>
+    <string name="mic_pack_ready">%1$s language pack ready.</string>
+    <string name="mic_pack_failed">The %1$s language pack did not download. Check the phone is online.</string>
+    <string name="mic_stopped_fmt">The phone\'s speech-to-text stopped (error %1$d).</string>
+    <string name="mic_channel">Mic</string>
+    <string name="mic_notification_title">Mic on</string>
+    <string name="mic_notification_text">Words go into the transcript while the mic is on.</string>
+
+    <!-- Options -->
+    <string name="options_empty">Options land here about 3 s after you lift the pen.</string>
+    <string name="options_empty_warming">The GPU is warming. The first options take about 40 s.</string>
+    <string name="options_empty_live_off">Turn on Live options and they land here as you draw.</string>
+    <string name="options_empty_offline">Options need the computer, which is not connected.</string>
+    <string name="options_no_generator">Add keys in LivePad on the computer and options land here.</string>
+    <string name="one_more">One more</string>
+    <string name="option_put_under">Put under drawing</string>
+    <string name="option_take_out">Take out from under</string>
+    <string name="refine_failed">Refine failed. Hold the option to try again.</string>
+    <string name="options_failed">The options failed. Draw more to try again.</string>
+    <string name="option_failed">Failed</string>
+    <string name="option_failed_desc">Option %1$d, the newest one failed, the one before it shows</string>
+    <string name="option_desc">Option %1$d</string>
+    <string name="option_under_desc">Option %1$d, under your drawing</string>
+    <string name="refine">Refine</string>
+    <string name="under_drawing">Under your drawing</string>
+    <string name="under_drawing_clear">Take it out from under your drawing</string>
+    <string name="opacity_desc">Opacity of the option under your drawing</string>
+
+    <!-- Readouts -->
+    <string name="gpu_warming">GPU warming</string>
+    <string name="spend_near_fmt">Spend is %1$s of the %2$s design cap.</string>
+    <string name="gpu_subtle_fmt">GPU warming, %1$s</string>
+    <string name="budget_paused_session_fmt">Live paused at %1$s</string>
+    <string name="budget_paused_day_fmt">Live paused at %1$s today</string>
+    <string name="budget_change">Settings</string>
+    <string name="budget_add">Add A$2</string>
+
+    <!-- Transcript -->
+    <string name="transcript_empty">Words you say show here.</string>
+    <string name="transcript_title">Transcript</string>
+    <string name="transcript_by_computer">Mic on. The computer is listening.</string>
+    <string name="transcript_by_phone">Mic on. This phone is listening.</string>
+    <string name="transcript_open">Open transcript</string>
+    <string name="transcript_edit">Fix the words</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="note_hint">Type a note</string>
+    <string name="note_add">Add</string>
+
+    <!-- AI analysis and the lane. Never name a provider here (WordingTest). -->
+    <string name="ai_sent">Sent for AI analysis</string>
+    <string name="ai_received">AI has the page</string>
+    <string name="ai_done">AI analysis done</string>
+    <string name="ai_not_listening">No AI answer in 20 s. Check its session is open on the computer.</string>
+    <string name="ai_reply_fmt">AI: %1$s</string>
+    <string name="ai_reply_open">Read the whole answer</string>
+    <string name="ref_chip">New page from AI</string>
+    <!-- pictures the AI put up to look at (round 7) -->
+    <plurals name="review_come">
+        <item quantity="one">%1$d picture to look at</item>
+        <item quantity="other">%1$d pictures to look at</item>
+    </plurals>
+    <string name="review_come_text">Tap to open them in LivePad.</string>
+    <string name="review_channel">Pictures to look at</string>
+    <string name="review_channel_quiet">Pictures to look at, silent</string>
+    <string name="review_unlock">Unlock and open</string>
+    <string name="review_later">Later</string>
+    <string name="review_good">Good as is</string>
+    <string name="review_change">Change this</string>
+    <string name="review_nothing">Draw on the picture, or say what to change.</string>
+    <string name="review_waits">Feedback waits for the computer</string>
+    <string name="review_coming">Feedback goes over at the next pause</string>
+    <string name="review_arrived">Feedback arrived %1$s</string>
+    <string name="review_ai_seen">AI has read it</string>
+    <string name="review_ai_working">AI is working on it</string>
+    <string name="review_ai_done">AI is done</string>
+    <string name="review_ai_says">%1$s: %2$s</string>
+    <string name="review_picture_desc">Picture %1$d of %2$d %3$s</string>
+    <string name="review_words_empty">Words about this picture show here.</string>
+    <string name="clear_old_ink">Clear old ink</string>
+
+    <!-- Drawing with no computer paired (round 2 P, round 4 U) -->
+    <string name="feat_pair">Pair a computer</string>
+    <string name="need_options">Pair a computer and options land here as you draw.</string>
+    <string name="need_examine">Examine needs a paired computer.</string>
+    <string name="local_pair">Pair a computer</string>
+    <string name="local_forget_body">The pages stay on this phone. Pairing again needs the computer\'s code.</string>
+</resources>

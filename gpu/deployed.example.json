@@ -1,0 +1,7 @@
+{
+ "templateId": "",
+ "image": "pytorch/pytorch:2.14.1-cuda12.6-cudnn9-runtime",
+ "endpointId": "",
+ "networkVolumeId": "",
+ "dataCenter": ""
+}

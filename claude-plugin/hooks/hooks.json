@@ -1,0 +1,4 @@
+{
+  "description": "Opens the LivePad pane with /livepad (and by itself in sessions the livepad launcher starts), follows the LivePad server on this computer over its loopback local API, shows the live page and options, and posts strokes, picks and buttons back to it. Changes nothing outside the pane.",
+  "modules": ["./livepad.tsx"]
+}

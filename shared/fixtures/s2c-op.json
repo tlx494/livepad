@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "type": "op",
+  "op": {
+    "v": 1,
+    "type": "stroke.add",
+    "stroke": {
+      "id": "st_2",
+      "pageId": "pg_1",
+      "tool": "highlighter",
+      "color": "#F2C200",
+      "width": 18,
+      "points": [
+        {
+          "x": 100,
+          "y": 100,
+          "p": 1,
+          "t": 1796883005000
+        },
+        {
+          "x": 200,
+          "y": 105,
+          "p": 1,
+          "t": 1796883005100
+        }
+      ]
+    }
+  },
+  "rev": 18,
+  "by": "cl_phone_1"
+}

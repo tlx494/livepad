@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "type": "stroke.add",
+  "stroke": {
+    "id": "st_9",
+    "pageId": "pg_1",
+    "tool": "pen",
+    "color": "#1A1A1A",
+    "width": 3,
+    "points": [
+      {
+        "x": 10,
+        "y": 10,
+        "p": 0.5,
+        "t": 1797248920000
+      }
+    ],
+    "layerId": "ly_1_2"
+  }
+}

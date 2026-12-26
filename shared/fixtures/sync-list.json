@@ -1,0 +1,22 @@
+{
+  "computerId": "cmp_5f2a9c0d1e7b4388",
+  "computerName": "Studio-MacBook-Pro",
+  "sessions": [
+    {
+      "id": "ses_1",
+      "title": "Juggling Woman arm",
+      "project": "market-day",
+      "changedAt": 1797248920000,
+      "createdAt": 1797248919995,
+      "pageCount": 2,
+      "thumb": "thumbs/pg_1-17.jpg",
+      "rev": 17
+    }
+  ],
+  "deleted": [
+    {
+      "id": "ses_old1",
+      "t": 1797248920000
+    }
+  ]
+}

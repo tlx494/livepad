@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A young woman, an acrobat in a yellow suit, with five oranges in the air above her, stands on a wooden market table. Morning light, plain square, soft colours.\"},{\"prompt\":\"A young woman, an acrobat in a yellow suit, with five oranges in the air above her, stands on a wooden market table in warm dusk light, watercolour with loose ink lines.\"},{\"prompt\":\"A young woman, an acrobat in a yellow suit, with five oranges in the air above her, stands on a wooden market table in cool blue evening light with one lamp lit.\"}],\"title\":\"Juggling woman, market\",\"brief\":\"An acrobat in yellow juggles oranges on a market table. Soft colours, cheerful mood.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"The Juggling Woman on the market table, as drawn.\"}]}",
+  "usage": {
+    "input_tokens": 1096,
+    "output_tokens": 466,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1265
+}

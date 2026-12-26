@@ -1,0 +1,71 @@
+{
+  "v": 1,
+  "type": "session.import",
+  "role": "phone",
+  "clientId": "cl_phone_1",
+  "clientMono": 123456789,
+  "session": {
+    "id": "ses_a1b2c3d4e5f6",
+    "title": "Kitchen shelf",
+    "pages": [
+      {
+        "id": "pg_l1",
+        "aspect": 0.75
+      },
+      {
+        "id": "pg_l2",
+        "aspect": 0.75,
+        "title": "Side view"
+      }
+    ],
+    "currentPageId": "pg_l2",
+    "strokes": [
+      {
+        "id": "st_l1",
+        "pageId": "pg_l1",
+        "tool": "pen",
+        "color": "#1A1A1A",
+        "width": 3,
+        "points": [
+          { "x": 100, "y": 120, "p": 0.5, "t": 1765400000000 },
+          { "x": 180, "y": 160, "p": 0.6, "t": 1765400000016 }
+        ]
+      },
+      {
+        "id": "st_l2",
+        "pageId": "pg_l2",
+        "tool": "highlighter",
+        "color": "#FFD60A",
+        "width": 12,
+        "points": [
+          { "x": 300, "y": 400, "p": 1, "t": 1765400005000 },
+          { "x": 520, "y": 410, "p": 1, "t": 1765400005040 }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "id": "segp_l1",
+        "text": "a shelf here",
+        "words": [
+          { "w": "a", "t0": 1765400000100, "t1": 1765400000200 },
+          { "w": "shelf", "t0": 1765400000250, "t1": 1765400000700 },
+          { "w": "here", "t0": 1765400000760, "t1": 1765400001100 }
+        ],
+        "final": true,
+        "src": "stt",
+        "t0": 1765400000100,
+        "t1": 1765400001100
+      },
+      {
+        "id": "segp_l2",
+        "text": "oak, not pine",
+        "words": [],
+        "final": true,
+        "src": "typed",
+        "t0": 1765400006000,
+        "t1": 1765400006000
+      }
+    ]
+  }
+}

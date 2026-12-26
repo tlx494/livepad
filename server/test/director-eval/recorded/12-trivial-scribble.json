@@ -1,0 +1,11 @@
+{
+  "text": "{\"options\":[{\"prompt\":\"A single bold black zigzag line on a plain white paper background, drawn in a loose hand-sketched ink style, a simple Z-shaped stroke tilted slightly, minimal and clean with lots of empty space.\"},{\"prompt\":\"A single bold zigzag stroke on plain off-white paper, rendered as a graphite pencil sketch with soft shading along the line, the Z-shape tilted at a gentle diagonal, quiet and minimal.\"},{\"prompt\":\"A single thick zigzag line in a bold graphic style on a cream paper background, the Z-shape slanted diagonally, flat ink colour with crisp edges, minimal modern composition.\"}],\"title\":\"Zigzag stroke, blank page\",\"brief\":\"A minimal sketch on blank paper: a single bold zigzag line, hand-drawn ink style, monochrome palette, quiet and simple mood.\",\"intents\":[{\"id\":\"I1\",\"summary\":\"Settled pen-only zigzag stroke; no spoken meaning yet, so keep it as a simple drawn Z-shape.\"}]}",
+  "usage": {
+    "input_tokens": 1110,
+    "output_tokens": 363,
+    "cache_read_input_tokens": 2090,
+    "cache_creation_input_tokens": 0
+  },
+  "stopReason": "end_turn",
+  "firstTextMs": 1438
+}

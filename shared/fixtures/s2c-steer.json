@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "type": "steer",
+  "steer": {
+    "pageId": "pg_1",
+    "change": {
+      "value": 85,
+      "locked": false,
+      "auto": 90
+    },
+    "sliders": [
+      {
+        "id": "sl_1",
+        "low": "eerie",
+        "high": "cosy",
+        "value": 70,
+        "read": 55,
+        "touched": true,
+        "locked": false
+      },
+      {
+        "id": "sl_2",
+        "low": "plain",
+        "high": "70s poster",
+        "value": 50,
+        "read": 50,
+        "touched": false,
+        "locked": true,
+        "custom": true
+      }
+    ],
+    "menu": [
+      {
+        "id": "sl_3",
+        "low": "quiet",
+        "high": "busy"
+      }
+    ],
+    "mood": "warm, sleepy, a little lonely",
+    "reading": true
+  }
+}
