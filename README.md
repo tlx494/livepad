@@ -2,11 +2,11 @@
 
 Draw on your phone and talk while you draw, and pictures come as you go. Tap one and it slides under your drawing, so you can keep drawing on top of it.
 
-There's no Generate button. About three seconds after the pen lifts, the first picture lands beside the page and two more follow. LivePad matches your words to your lines by when they happened, so you can say "make this longer" and it knows which line you mean.
+There's no Generate button. When the pen lifts, LivePad starts three pictures, and each takes 5 to 11 seconds. LivePad matches your words to your lines by when they happened, so you can say "make this longer" and it knows which line you mean.
 
 It can also send a page to Claude Code: your marks, numbered, with what you said about each one.
 
-Pictures and a pad to try: [danielodea.com/livepad](https://danielodea.com/livepad/). I made this for myself. There's no download yet, so for now you build it from here.
+Downloads for Mac, Windows and Android, with pictures and a pad to try: [danielodea.com/livepad](https://danielodea.com/livepad/). It's free. I made it for myself. To build it yourself, read on.
 
 ## What you need
 
